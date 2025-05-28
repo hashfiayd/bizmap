@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/colorSurface"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/history_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Perbandingan Data Sebelum dan Sesudah"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:paddingTop="15dp"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:id="@+id/history_change_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Diubah pada: 22 Apr 2025, 14:55 oleh hasfi_daulay"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data Baru"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:background="?attr/colorPrimary"
+                android:textColor="@android:color/white" />
+
+            <LinearLayout
+                android:id="@+id/new_data_container"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/colorSurface"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp">
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/old_data_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data Lama"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:background="@android:color/darker_gray"
+                android:textColor="@android:color/white" />
+
+            <LinearLayout
+                android:id="@+id/old_data_container"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/colorSurface"
+                android:layout_marginTop="4dp">
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <Button
+        android:id="@+id/close_comparison_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tutup"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

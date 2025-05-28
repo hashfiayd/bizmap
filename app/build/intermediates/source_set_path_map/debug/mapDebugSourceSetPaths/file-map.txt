@@ -1,0 +1,87 @@
+com.example.se.app-pngs-0 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\generated\res\pngs\debug
+com.example.se.app-res-1 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\generated\res\processDebugGoogleServices
+com.example.se.app-resValues-2 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\generated\res\resValues\debug
+com.example.se.app-packageDebugResources-3 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.se.app-packageDebugResources-4 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.se.app-debug-5 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.se.app-debug-6 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\src\debug\res
+com.example.se.app-main-7 C:\Hashfi\M Hashfi Fanny AYD\MBKM\BPS\SE3\SE\app\src\main\res
+com.example.se.app-transition-1.5.1-8 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\018945f5e2c3021fac0568b4feebcb6c\transformed\transition-1.5.1\res
+com.example.se.app-profileinstaller-1.4.0-9 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\058225d5a76bc6a59e7d8df96c171086\transformed\profileinstaller-1.4.0\res
+com.example.se.app-core-common-2.0.3-10 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\0823eeb1b854b7f02400e5267d760df6\transformed\core-common-2.0.3\res
+com.example.se.app-places-4.1.0-11 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\0ac1d771a2a0362a01027691b400a8e2\transformed\places-4.1.0\res
+com.example.se.app-material-1.12.0-12 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\131eadd2083cb8615aad33c1fbba517c\transformed\material-1.12.0\res
+com.example.se.app-activity-1.10.1-13 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\170e5eeb1ba4a793b8c352e0e708fc12\transformed\activity-1.10.1\res
+com.example.se.app-activity-ktx-1.10.1-14 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\1a2a1ed0ea77511552e3873237f2037c\transformed\activity-ktx-1.10.1\res
+com.example.se.app-security-crypto-1.1.0-alpha06-15 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\1c53f78587680235b4fc1ed2fd96e6d6\transformed\security-crypto-1.1.0-alpha06\res
+com.example.se.app-core-1.15.0-16 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\212fcfca0186cac8845251eaed5e96a4\transformed\core-1.15.0\res
+com.example.se.app-preference-1.2.1-17 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\21deea9bf489af864e4fe2efb0535e2f\transformed\preference-1.2.1\res
+com.example.se.app-ui-unit-release-18 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\2a7591861ced43dc9fe8ae8f7176f444\transformed\ui-unit-release\res
+com.example.se.app-core-viewtree-1.0.0-19 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\2abfcb06fecd282d9619b0ccecf8a6f5\transformed\core-viewtree-1.0.0\res
+com.example.se.app-savedstate-1.2.1-20 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\38966bbcdb870f699dc7760a40572399\transformed\savedstate-1.2.1\res
+com.example.se.app-customview-poolingcontainer-1.0.0-21 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\39b88f8a34d134c0af3c32a0804bb610\transformed\customview-poolingcontainer-1.0.0\res
+com.example.se.app-sqlite-framework-2.4.0-22 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\3fc334fe043624fecfaa005b88872170\transformed\sqlite-framework-2.4.0\res
+com.example.se.app-drawerlayout-1.1.1-23 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\423ce0410854cd0bad334a340fbc5f8f\transformed\drawerlayout-1.1.1\res
+com.example.se.app-ui-tooling-preview-release-24 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\43b5d3afbdf14f59ec16fc327df1e081\transformed\ui-tooling-preview-release\res
+com.example.se.app-play-services-auth-20.7.0-25 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\4e5f5a5263aed9a1ada633e9e5baa2fd\transformed\play-services-auth-20.7.0\res
+com.example.se.app-lifecycle-viewmodel-savedstate-2.8.7-26 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\4fa71d61260bf5f4621f66497b0e3fc1\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.se.app-ui-util-release-27 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\5742c301f54389d396f530c1b09ecaa2\transformed\ui-util-release\res
+com.example.se.app-lifecycle-viewmodel-ktx-2.8.7-28 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\58b94bc52f47bbdb6a296eb880b870a2\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.example.se.app-appcompat-1.7.0-29 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\5f0f2b8d62b1b01c81afcd823ce63dbf\transformed\appcompat-1.7.0\res
+com.example.se.app-play-services-base-18.5.0-30 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\619f4af22ae24687901d93c23abdd31a\transformed\play-services-base-18.5.0\res
+com.example.se.app-lifecycle-runtime-ktx-release-31 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\65ecf1623631d6d18e0dcf26cd96653d\transformed\lifecycle-runtime-ktx-release\res
+com.example.se.app-cardview-1.0.0-32 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\664c771e9d14f216370fd92071885e59\transformed\cardview-1.0.0\res
+com.example.se.app-lifecycle-viewmodel-release-33 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\6891c495a2619f90dd7a7cf5154d1120\transformed\lifecycle-viewmodel-release\res
+com.example.se.app-slidingpanelayout-1.2.0-34 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\69bee998b3d9736e65ac801b556a2162\transformed\slidingpanelayout-1.2.0\res
+com.example.se.app-activity-compose-1.10.1-35 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\69c08e52c4ed0dde1e7ff2a14e3ba9e6\transformed\activity-compose-1.10.1\res
+com.example.se.app-savedstate-ktx-1.2.1-36 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\6a29afc3fde98b3ae955466ed2dfed17\transformed\savedstate-ktx-1.2.1\res
+com.example.se.app-ui-tooling-release-37 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\6b5dfb99096c1f1c96f48ce8da41c765\transformed\ui-tooling-release\res
+com.example.se.app-startup-runtime-1.1.1-38 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\6be4385c4c8d0df5d38c0d456e7c1660\transformed\startup-runtime-1.1.1\res
+com.example.se.app-ui-graphics-release-39 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\6d03417c2300e592d024322f180620a3\transformed\ui-graphics-release\res
+com.example.se.app-animation-release-40 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\702b8669656e8fc8337192f51a55ee6f\transformed\animation-release\res
+com.example.se.app-graphics-path-1.0.1-41 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\7c7e4bf5bda560d3c091c4c0f8c7cdd4\transformed\graphics-path-1.0.1\res
+com.example.se.app-material-ripple-release-42 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\7ed3adde2853242a2f0bc0a56182c8d5\transformed\material-ripple-release\res
+com.example.se.app-foundation-layout-release-43 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\825dace675eb71a2e2446104bc5c4abe\transformed\foundation-layout-release\res
+com.example.se.app-core-runtime-2.2.0-44 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\86dfcefd8e225bac416cff878e9893c0\transformed\core-runtime-2.2.0\res
+com.example.se.app-browser-1.4.0-45 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\892fc90336e5329ec4eed059681822a9\transformed\browser-1.4.0\res
+com.example.se.app-firebase-common-21.0.0-46 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\8ecf3c5ff0254b1ee8ab4e0dd804b924\transformed\firebase-common-21.0.0\res
+com.example.se.app-ui-text-release-47 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\90b79838868040dd652815cb504467b6\transformed\ui-text-release\res
+com.example.se.app-play-services-maps-19.1.0-48 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\91e2b17f3757b2420bd8337c8d5519de\transformed\play-services-maps-19.1.0\res
+com.example.se.app-play-services-basement-18.4.0-49 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\966b982d22e53f0aa89a9e9a607bff99\transformed\play-services-basement-18.4.0\res
+com.example.se.app-animation-core-release-50 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\98d221f9c7e35d87a893044ccecaafb6\transformed\animation-core-release\res
+com.example.se.app-lifecycle-runtime-release-51 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\a1450720cc73e6bf9d8707159da86acd\transformed\lifecycle-runtime-release\res
+com.example.se.app-room-ktx-2.6.1-52 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\a27900329881ef8ac34290add7668748\transformed\room-ktx-2.6.1\res
+com.example.se.app-material3-release-53 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\a325ef7c2bfb466b33fe202911973a7f\transformed\material3-release\res
+com.example.se.app-lifecycle-livedata-2.8.7-54 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\a9e6129303191f1db9d959840ec1a1dc\transformed\lifecycle-livedata-2.8.7\res
+com.example.se.app-lifecycle-runtime-compose-release-55 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\abbfedd5ff8471b785d0f7b97eb35bba\transformed\lifecycle-runtime-compose-release\res
+com.example.se.app-annotation-experimental-1.4.1-56 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\ae5195ec1c2369d30517e58e99fa055e\transformed\annotation-experimental-1.4.1\res
+com.example.se.app-material-icons-core-release-57 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\b1c20909153cc227a4c872b205ff775a\transformed\material-icons-core-release\res
+com.example.se.app-sqlite-2.4.0-58 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\b295cef32d4f525b8ed973f2f68db7e3\transformed\sqlite-2.4.0\res
+com.example.se.app-fragment-1.5.4-59 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\b345520461641bda6abf1ff44fd842db\transformed\fragment-1.5.4\res
+com.example.se.app-appcompat-resources-1.7.0-60 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\b4bdf3add5b5967c15bf7ce8f95e3f8d\transformed\appcompat-resources-1.7.0\res
+com.example.se.app-ui-release-61 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\b88d21b98f33162811004118a53d1796\transformed\ui-release\res
+com.example.se.app-tracing-1.2.0-62 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\bc706d50f42a2a2031ea08b0d58372b1\transformed\tracing-1.2.0\res
+com.example.se.app-runtime-release-63 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c3b27872d7caa30ce77f67a144f8fbcd\transformed\runtime-release\res
+com.example.se.app-lifecycle-livedata-core-2.8.7-64 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c3f370fe2d8589572b4e86be48c792d3\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.se.app-room-runtime-2.6.1-65 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c5ed67ed88f43c39bfa2a6771f9fbbb1\transformed\room-runtime-2.6.1\res
+com.example.se.app-constraintlayout-2.2.1-66 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c80a461010a8d91ac06e5a1da239505d\transformed\constraintlayout-2.2.1\res
+com.example.se.app-ui-tooling-data-release-67 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c81ccfa7a579eeb8a174307837a76daf\transformed\ui-tooling-data-release\res
+com.example.se.app-views-2.0.2-68 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\c8b2a2fcf4144310cabb40822e1a04c3\transformed\views-2.0.2\res
+com.example.se.app-window-1.0.0-69 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\ca0967995616a21c46cb9b756cad8b60\transformed\window-1.0.0\res
+com.example.se.app-credentials-1.2.0-rc01-70 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\cd4d828028ba1d2d8260b47eb9f84b77\transformed\credentials-1.2.0-rc01\res
+com.example.se.app-viewpager2-1.1.0-beta02-71 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\d290f26f31e9eaa61e1f952eaab0855a\transformed\viewpager2-1.1.0-beta02\res
+com.example.se.app-recyclerview-1.4.0-72 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\d629673238cfdbfa3167249c78ad09fb\transformed\recyclerview-1.4.0\res
+com.example.se.app-ui-test-manifest-1.7.8-73 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\d731b01e82596c245ed3f92845a64d2f\transformed\ui-test-manifest-1.7.8\res
+com.example.se.app-emoji2-views-helper-1.3.0-74 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\d8785ce310df617184b24fcdd449ac13\transformed\emoji2-views-helper-1.3.0\res
+com.example.se.app-coordinatorlayout-1.3.0-75 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\dc7c5654876f7b00521f2d06fbf5035f\transformed\coordinatorlayout-1.3.0\res
+com.example.se.app-foundation-release-76 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\e1996f9f32da427eeb50d06844ab2bfc\transformed\foundation-release\res
+com.example.se.app-lifecycle-livedata-core-ktx-2.8.7-77 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\e8dc3be9fefcffcd42f4c0905fca92a3\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.example.se.app-core-ktx-1.15.0-78 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\ed064c36656e70b37317f93013e2b2f1\transformed\core-ktx-1.15.0\res
+com.example.se.app-lifecycle-livedata-ktx-2.8.7-79 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\f053e67de8542fb7fe8bb5b9c02dcce5\transformed\lifecycle-livedata-ktx-2.8.7\res
+com.example.se.app-material-release-80 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\f678c1239e08de7dba25795a1600d2ac\transformed\material-release\res
+com.example.se.app-credentials-play-services-auth-1.2.0-rc01-81 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\f74385c747aa7573bafe75bc971be9f2\transformed\credentials-play-services-auth-1.2.0-rc01\res
+com.example.se.app-android-maps-utils-2.3.0-82 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\f794db6f0dd4890ea5e49ce711dcf801\transformed\android-maps-utils-2.3.0\res
+com.example.se.app-emoji2-1.3.0-83 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\f7c50278d1248f680ab61dbb5b7965a1\transformed\emoji2-1.3.0\res
+com.example.se.app-ui-geometry-release-84 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\fa6cec8740afb0e05d644a6f0db9e432\transformed\ui-geometry-release\res
+com.example.se.app-runtime-saveable-release-85 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\fc1d6de590c4780309bac31bef0f46b9\transformed\runtime-saveable-release\res
+com.example.se.app-lifecycle-process-2.8.7-86 C:\Users\TUFF F15\.gradle\caches\8.11.1\transforms\fe38249dbd93238c7c66e0a038c978e3\transformed\lifecycle-process-2.8.7\res

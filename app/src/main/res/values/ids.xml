@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add this ID for the clear button -->
+    <item name="search_bar_clear_button" type="id" />
+</resources>

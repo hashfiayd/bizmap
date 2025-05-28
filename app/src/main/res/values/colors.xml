@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorSecondary">#625B71</color>
+    <color name="colorTertiary">#7D5260</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="status_operational">#4CAF50</color>
+    <color name="status_temp_closed">#FFC107</color>
+    <color name="status_closed">#F44336</color>
+    <color name="status_unknown">#9E9E9E</color>
+    <color name="selected_marker_color">#FF0000</color>
+    <color name="restaurant_marker_color">#FF9800</color>
+    <color name="cafe_marker_color">#FFEB3B</color>
+    <color name="hotel_marker_color">#9C27B0</color>
+    <color name="shopping_marker_color">#03A9F4</color>
+    <color name="park_marker_color">#4CAF50</color>
+    <color name="hospital_marker_color">#E91E63</color>
+    <color name="school_marker_color">#00BCD4</color>
+    <color name="bank_marker_color">#2196F3</color>
+    <color name="default_marker_color">#9E9E9E</color>
+    <color name="dialogTitleBackground">#F5F5F5</color>
+    <color name="dialogButtonTextColor">#3F51B5</color>
+    <color name="dialogTextColor">#333333</color>
+    <color name="dialogDividerColor">#E0E0E0</color>
+</resources>
