@@ -10,18 +10,18 @@
     <com.google.android.material.imageview.ShapeableImageView
         android:layout_width="150dp"
         android:layout_height="150dp"
-        android:src="@drawable/bps"
         android:layout_centerInParent="true"
-        />
+        android:src="@drawable/bps" />
+
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Copyright | Teknik Informatika Internship"
-        android:textStyle="italic"
-        android:textAllCaps="false"
         android:layout_alignParentBottom="true"
-        android:gravity="center"
         android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="Copyright | Teknik Informatika Internship"
+        android:textAllCaps="false"
+        android:textStyle="italic"
 
         />
 

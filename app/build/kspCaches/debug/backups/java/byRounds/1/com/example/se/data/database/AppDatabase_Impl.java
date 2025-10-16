@@ -38,10 +38,10 @@ public final class AppDatabase_Impl extends AppDatabase {
   @Override
   @NonNull
   protected SupportSQLiteOpenHelper createOpenHelper(@NonNull final DatabaseConfiguration config) {
-    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(5) {
+    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(6) {
       @Override
       public void createAllTables(@NonNull final SupportSQLiteDatabase db) {
-        db.execSQL("CREATE TABLE IF NOT EXISTS `locations` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `placeId` TEXT NOT NULL, `placeName` TEXT NOT NULL, `placeBusinessStatus` TEXT NOT NULL, `placeAddress` TEXT NOT NULL, `placeTypes` TEXT NOT NULL, `placeLatitude` REAL, `placeLongitude` REAL, `updatedBy` TEXT NOT NULL, `category` TEXT NOT NULL, `description` TEXT NOT NULL, `status` TEXT NOT NULL, `source` TEXT NOT NULL, `kecamatan` TEXT NOT NULL, `validFrom` INTEGER NOT NULL, `validTo` INTEGER, `isActive` INTEGER NOT NULL)");
+        db.execSQL("CREATE TABLE IF NOT EXISTS `locations` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `placeId` TEXT NOT NULL, `placeName` TEXT NOT NULL, `placeBusinessStatus` TEXT NOT NULL, `placeAddress` TEXT NOT NULL, `placeTypes` TEXT NOT NULL, `placeLatitude` REAL, `placeLongitude` REAL, `updatedBy` TEXT NOT NULL, `category` TEXT NOT NULL, `description` TEXT NOT NULL, `status` TEXT NOT NULL, `source` TEXT NOT NULL, `updatedAt` INTEGER NOT NULL, `isActive` INTEGER NOT NULL)");
         db.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_locations_placeId` ON `locations` (`placeId`)");
         db.execSQL("CREATE INDEX IF NOT EXISTS `index_locations_placeLatitude_placeLongitude` ON `locations` (`placeLatitude`, `placeLongitude`)");
         db.execSQL("CREATE INDEX IF NOT EXISTS `index_locations_isActive` ON `locations` (`isActive`)");
@@ -49,7 +49,7 @@ public final class AppDatabase_Impl extends AppDatabase {
         db.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_users_email` ON `users` (`email`)");
         db.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_users_username` ON `users` (`username`)");
         db.execSQL("CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)");
-        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '844f555122e20291a8392e300795c6ff')");
+        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'de30a7e747b8a5051a7df3bd922628d8')");
       }
 
       @Override
@@ -99,7 +99,7 @@ public final class AppDatabase_Impl extends AppDatabase {
       @NonNull
       public RoomOpenHelper.ValidationResult onValidateSchema(
           @NonNull final SupportSQLiteDatabase db) {
-        final HashMap<String, TableInfo.Column> _columnsLocations = new HashMap<String, TableInfo.Column>(17);
+        final HashMap<String, TableInfo.Column> _columnsLocations = new HashMap<String, TableInfo.Column>(15);
         _columnsLocations.put("id", new TableInfo.Column("id", "INTEGER", true, 1, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsLocations.put("placeId", new TableInfo.Column("placeId", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsLocations.put("placeName", new TableInfo.Column("placeName", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
@@ -113,9 +113,7 @@ public final class AppDatabase_Impl extends AppDatabase {
         _columnsLocations.put("description", new TableInfo.Column("description", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsLocations.put("status", new TableInfo.Column("status", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsLocations.put("source", new TableInfo.Column("source", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
-        _columnsLocations.put("kecamatan", new TableInfo.Column("kecamatan", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
-        _columnsLocations.put("validFrom", new TableInfo.Column("validFrom", "INTEGER", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
-        _columnsLocations.put("validTo", new TableInfo.Column("validTo", "INTEGER", false, 0, null, TableInfo.CREATED_FROM_ENTITY));
+        _columnsLocations.put("updatedAt", new TableInfo.Column("updatedAt", "INTEGER", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsLocations.put("isActive", new TableInfo.Column("isActive", "INTEGER", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         final HashSet<TableInfo.ForeignKey> _foreignKeysLocations = new HashSet<TableInfo.ForeignKey>(0);
         final HashSet<TableInfo.Index> _indicesLocations = new HashSet<TableInfo.Index>(3);
@@ -148,7 +146,7 @@ public final class AppDatabase_Impl extends AppDatabase {
         }
         return new RoomOpenHelper.ValidationResult(true, null);
       }
-    }, "844f555122e20291a8392e300795c6ff", "69b062d980002cbb3d2c79087e6ebfa7");
+    }, "de30a7e747b8a5051a7df3bd922628d8", "e4a5a80c6b02568a3f4e6191c14f65c3");
     final SupportSQLiteOpenHelper.Configuration _sqliteConfig = SupportSQLiteOpenHelper.Configuration.builder(config.context).name(config.name).callback(_openCallback).build();
     final SupportSQLiteOpenHelper _helper = config.sqliteOpenHelperFactory.create(_sqliteConfig);
     return _helper;

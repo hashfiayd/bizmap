@@ -10,9 +10,9 @@
         android:id="@+id/category_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textStyle="bold"
+        android:paddingBottom="4dp"
         android:textSize="16sp"
-        android:paddingBottom="4dp" />
+        android:textStyle="bold" />
 
     <LinearLayout
         android:id="@+id/place_types_container"

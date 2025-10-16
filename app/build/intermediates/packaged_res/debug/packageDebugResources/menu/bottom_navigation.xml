@@ -4,15 +4,15 @@
         android:id="@+id/item_1"
         android:enabled="true"
         android:icon="@drawable/outline_history_24"
-        android:title="History"/>
+        android:title="History" />
     <item
         android:id="@+id/item_2"
         android:enabled="true"
         android:icon="@drawable/maps"
-        android:title="Maps"/>
+        android:title="Maps" />
     <item
         android:id="@+id/item_3"
         android:enabled="true"
         android:icon="@drawable/profile"
-        android:title="Profile"/>
+        android:title="Profile" />
 </menu>

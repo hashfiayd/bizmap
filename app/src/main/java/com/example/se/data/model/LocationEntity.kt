@@ -30,8 +30,6 @@ data class LocationEntity(
     val description: String,
     val status: String,
     val source: String,
-    val kecamatan: String,
-    val validFrom: Long = System.currentTimeMillis(),
-    val validTo: Long? = null,
+    val updatedAt: Long = System.currentTimeMillis(),
     val isActive: Boolean = true
 )

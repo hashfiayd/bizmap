@@ -1,102 +1,94 @@
 [
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\bottom_sheet_drag_handle.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\bottom_sheet_drag_handle.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/layout_search_result.xml",
+        "source": "com.example.se.app-main-7:/layout/layout_search_result.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\layout_vertical_comparison.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\layout_vertical_comparison.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/bottom_sheet_peek.xml",
+        "source": "com.example.se.app-main-7:/layout/bottom_sheet_peek.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\fragment_location_detail.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\fragment_location_detail.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_list.xml",
+        "source": "com.example.se.app-main-7:/layout/item_list.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\activity_splash_screen.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\activity_splash_screen.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/layout_filter_sheet.xml",
+        "source": "com.example.se.app-main-7:/layout/layout_filter_sheet.xml"
+    },
+    {
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/dropdown_item.xml",
+        "source": "com.example.se.app-main-7:/layout/dropdown_item.xml"
+    },
+    {
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/dialog_place_types.xml",
+        "source": "com.example.se.app-main-7:/layout/dialog_place_types.xml"
+    },
+    {
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/bottom_sheet_drag_handle.xml",
+        "source": "com.example.se.app-main-7:/layout/bottom_sheet_drag_handle.xml"
+    },
+    {
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/fragment_data.xml",
+        "source": "com.example.se.app-main-7:/layout/fragment_data.xml"
     },
     {
         "merged": "com.example.se.app-mergeDebugResources-4:/layout/activity_main.xml",
         "source": "com.example.se.app-main-7:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_place_type_category.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_place_type_category.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_user.xml",
+        "source": "com.example.se.app-main-7:/layout/item_user.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\fragment_data.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\fragment_data.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/fragment_maps.xml",
+        "source": "com.example.se.app-main-7:/layout/fragment_maps.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\bottom_sheet_peek.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\bottom_sheet_peek.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_location.xml",
+        "source": "com.example.se.app-main-7:/layout/item_location.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\layout_filter_sheet.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\layout_filter_sheet.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_card.xml",
+        "source": "com.example.se.app-main-7:/layout/item_card.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\fragment_maps.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\fragment_maps.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_search_result.xml",
+        "source": "com.example.se.app-main-7:/layout/item_search_result.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\activity_main.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\activity_main.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/fragment_profile.xml",
+        "source": "com.example.se.app-main-7:/layout/fragment_profile.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\dialog_edit_marker.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\dialog_edit_marker.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/layout_vertical_comparison.xml",
+        "source": "com.example.se.app-main-7:/layout/layout_vertical_comparison.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\layout_history_comparison.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\layout_history_comparison.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/dialog_edit_marker.xml",
+        "source": "com.example.se.app-main-7:/layout/dialog_edit_marker.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_user.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_user.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_history.xml",
+        "source": "com.example.se.app-main-7:/layout/item_history.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\layout_search_result.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\layout_search_result.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/fragment_location_detail.xml",
+        "source": "com.example.se.app-main-7:/layout/fragment_location_detail.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\dropdown_item.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\dropdown_item.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/item_place_type_category.xml",
+        "source": "com.example.se.app-main-7:/layout/item_place_type_category.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\dialog_filter.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\dialog_filter.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/activity_login.xml",
+        "source": "com.example.se.app-main-7:/layout/activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_list.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_list.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/activity_splash_screen.xml",
+        "source": "com.example.se.app-main-7:/layout/activity_splash_screen.xml"
     },
     {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_history.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_history.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\fragment_profile.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\fragment_profile.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_search_result.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_search_result.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\activity_login.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\activity_login.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_card.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_card.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\item_location.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\item_location.xml"
-    },
-    {
-        "merged": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-mergeDebugResources-4:\\layout\\dialog_place_types.xml",
-        "source": "C:\\Users\\TUFF F15\\.gradle\\daemon\\8.11.1\\com.example.se.app-main-7:\\layout\\dialog_place_types.xml"
+        "merged": "com.example.se.app-mergeDebugResources-4:/layout/dialog_filter.xml",
+        "source": "com.example.se.app-main-7:/layout/dialog_filter.xml"
     }
 ]

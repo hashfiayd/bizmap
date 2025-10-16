@@ -74,10 +74,6 @@ dependencies {
     implementation(libs.androidx.coordinatorlayout)
     implementation(libs.play.services.maps)
     implementation(libs.androidx.preference)
-    implementation(libs.firebase.auth.ktx)
-    implementation(libs.firebase.database)
-    implementation(libs.firebase.auth)
-    implementation(libs.firebase.firestore) // Maps support for Compose
 
     implementation(libs.room.runtime)
     implementation(libs.room.ktx)
@@ -108,12 +104,7 @@ dependencies {
     implementation(libs.vico.compose.m3)
     implementation(libs.vico.views)
 
-    implementation(libs.tensorflow.lite.v290)
-    implementation(libs.tensorflow.lite.support.v042)
-    implementation(libs.tensorflow.lite.metadata)
-    implementation(libs.tensorflow.lite.task.text.v042)
     implementation(libs.androidx.security.crypto)
-    implementation(libs.retrofit)
     implementation(libs.converter.gson)
     implementation(libs.logging.interceptor)
 }

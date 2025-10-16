@@ -12,5 +12,5 @@
         android:layout_height="wrap_content"
         android:text="Place Title"
         android:textAlignment="center"
-        android:textAppearance="@style/TextAppearance.Material3.TitleMedium"/>
+        android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
 </LinearLayout>

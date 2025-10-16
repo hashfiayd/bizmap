@@ -16,46 +16,45 @@
             android:id="@+id/fragment_container"
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_weight="1"/>
+            android:layout_weight="1" />
 
         <com.google.android.material.bottomnavigation.BottomNavigationView
-            style="@style/Widget.Material3.BottomNavigationView"
             android:id="@+id/bottom_navigation"
+            style="@style/Widget.Material3.BottomNavigationView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="bottom"
-            app:menu="@menu/bottom_navigation"/>
+            app:menu="@menu/bottom_navigation" />
 
     </LinearLayout>
 
     <LinearLayout
+        android:id="@+id/search_chip"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:id="@+id/search_chip"
-        android:fitsSystemWindows="true">
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
 
         <com.google.android.material.search.SearchBar
             android:id="@+id/search_bar"
+            style="@style/Widget.Material3.SearchBar.Outlined"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            style="@style/Widget.Material3.SearchBar.Outlined"
+            android:hint="Search"
             app:forceDefaultNavigationOnClickListener="true"
-            app:navigationIcon="@drawable/ic_search"
-            android:hint="Search" />
+            app:navigationIcon="@drawable/ic_search" />
 
         <HorizontalScrollView
-            android:layout_marginHorizontal="@dimen/activity_horizontal_margin"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/activity_horizontal_margin">
 
             <com.google.android.material.chip.ChipGroup
-                style="@style/Widget.Material3.SearchBar"
                 android:id="@+id/chipGroup"
+                style="@style/Widget.Material3.SearchBar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:singleLine="true">
-            </com.google.android.material.chip.ChipGroup>
+                app:singleLine="true"></com.google.android.material.chip.ChipGroup>
         </HorizontalScrollView>
     </LinearLayout>
 

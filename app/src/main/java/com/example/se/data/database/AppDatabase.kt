@@ -11,7 +11,7 @@ import com.example.se.data.dao.UserDao
 import com.example.se.data.model.LocationEntity
 import com.example.se.data.model.User
 
-@Database(entities = [LocationEntity::class, User::class], version = 5, exportSchema = false)
+@Database(entities = [LocationEntity::class, User::class], version = 6, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
     abstract fun locationDao(): LocationDao
     abstract fun userDao(): UserDao

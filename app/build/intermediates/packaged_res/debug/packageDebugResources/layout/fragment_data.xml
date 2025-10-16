@@ -10,15 +10,16 @@
         android:id="@+id/emptyStateTextView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_margin="16dp"
         android:text="Belum ada data yang pernah Anda perbarui atau tambahkan"
         android:textAlignment="center"
-        android:visibility="gone"
-        android:layout_margin="16dp" />
+        android:visibility="gone" />
 
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:fitsSystemWindows="true">
+
         <com.google.android.material.appbar.CollapsingToolbarLayout
             style="Widget.Material3.CollapsingToolbar.Medium"
             android:layout_width="match_parent"
@@ -26,13 +27,14 @@
             app:collapsedTitleTextAppearance="?attr/textAppearanceTitleLarge"
             app:expandedTitleTextAppearance="?attr/textAppearanceHeadlineLarge"
             app:layout_scrollFlags="scroll|exitUntilCollapsed|noScroll">
+
             <com.google.android.material.appbar.MaterialToolbar
                 android:id="@+id/topAppBar"
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
                 android:elevation="0dp"
-                app:title="Data"
-                app:layout_collapseMode="pin"/>
+                app:layout_collapseMode="pin"
+                app:title="Data" />
         </com.google.android.material.appbar.CollapsingToolbarLayout>
 
     </com.google.android.material.appbar.AppBarLayout>
@@ -49,17 +51,17 @@
             android:orientation="vertical">
 
             <androidx.cardview.widget.CardView
+                style="@style/Widget.Material3.CardView.Elevated"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                style="@style/Widget.Material3.CardView.Elevated"
                 app:cardCornerRadius="24dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:orientation="vertical"
-                    android:paddingVertical="8dp"
-                    android:paddingHorizontal="@dimen/activity_vertical_margin">
+                    android:paddingHorizontal="@dimen/activity_vertical_margin"
+                    android:paddingVertical="8dp">
 
                     <com.google.android.material.card.MaterialCardView
                         android:layout_width="match_parent"
@@ -70,45 +72,46 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="vertical"
-                            android:visibility="gone"
-                            android:padding="16dp">
+                            android:padding="16dp"
+                            android:visibility="gone">
 
                             <com.google.android.material.textview.MaterialTextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="Filter"
-                                android:visibility="gone"
-                                android:textAppearance="@style/TextAppearance.Material3.TitleSmall"/>
+                                android:textAppearance="@style/TextAppearance.Material3.TitleSmall"
+                                android:visibility="gone" />
 
                             <HorizontalScrollView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content">
+
                                 <com.google.android.material.chip.ChipGroup
                                     android:id="@+id/chipGroup1"
                                     android:layout_width="match_parent"
-                                    android:layout_height="wrap_content">
-                                </com.google.android.material.chip.ChipGroup>
+                                    android:layout_height="wrap_content"></com.google.android.material.chip.ChipGroup>
 
                             </HorizontalScrollView>
+
                             <HorizontalScrollView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content">
+
                                 <com.google.android.material.chip.ChipGroup
                                     android:id="@+id/chipGroup2"
                                     android:layout_width="match_parent"
-                                    android:layout_height="wrap_content">
-                                </com.google.android.material.chip.ChipGroup>
+                                    android:layout_height="wrap_content"></com.google.android.material.chip.ChipGroup>
 
                             </HorizontalScrollView>
 
                             <HorizontalScrollView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content">
+
                                 <com.google.android.material.chip.ChipGroup
                                     android:id="@+id/chipGroup3"
                                     android:layout_width="match_parent"
-                                    android:layout_height="wrap_content">
-                                </com.google.android.material.chip.ChipGroup>
+                                    android:layout_height="wrap_content"></com.google.android.material.chip.ChipGroup>
 
                             </HorizontalScrollView>
 
@@ -119,7 +122,7 @@
                     <androidx.recyclerview.widget.RecyclerView
                         android:id="@+id/recyclerView"
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"/>
+                        android:layout_height="wrap_content" />
 
 
                 </LinearLayout>
@@ -133,20 +136,20 @@
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_margin="@dimen/activity_horizontal_margin"
         android:orientation="vertical"
         app:layout_anchor="@id/standard_bottom_sheet"
         app:layout_anchorGravity="top|end"
-        app:layout_dodgeInsetEdges="bottom"
-        android:layout_margin="@dimen/activity_horizontal_margin">
+        app:layout_dodgeInsetEdges="bottom">
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fab_filter"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            app:srcCompat="@drawable/filter"
             android:layout_gravity="bottom|end"
             android:layout_margin="16dp"
-            app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior" />
+            app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior"
+            app:srcCompat="@drawable/filter" />
 
         <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
             android:id="@+id/fab_add"
@@ -154,60 +157,60 @@
             android:layout_height="wrap_content"
             android:text="Add new data"
             app:icon="@drawable/add"
-            app:srcCompat="@drawable/add"
-            app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior"/>
+            app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior"
+            app:srcCompat="@drawable/add" />
     </LinearLayout>
 
 
     <FrameLayout
         android:id="@+id/standard_bottom_sheet"
-        app:layout_insetEdge="bottom"
         style="@style/Widget.Material3.BottomSheet"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+        app:layout_insetEdge="bottom">
 
         <com.google.android.material.bottomsheet.BottomSheetDragHandleView
-            style="@style/Widget.Material3.BottomSheet.DragHandle"
             android:id="@+id/drag_handle"
+            style="@style/Widget.Material3.BottomSheet.DragHandle"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
             android:layout_marginTop="20dp"
+            android:orientation="vertical"
             android:paddingHorizontal="16dp"
             android:paddingBottom="24dp">
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
                 android:text="Filter Data"
-                android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
-                android:layout_marginBottom="16dp"/>
+                android:textAppearance="@style/TextAppearance.Material3.TitleLarge" />
 
             <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                android:hint="Cari Lokasi"
-                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+                android:hint="Cari Lokasi">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/edit_search"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:inputType="text"/>
+                    android:inputType="text" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
                 android:text="Urut Berdasarkan"
-                android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
-                android:layout_marginBottom="8dp"/>
+                android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
 
             <RadioGroup
                 android:id="@+id/radio_group_sort"
@@ -219,34 +222,34 @@
                     android:id="@+id/radio_name_asc"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Nama (A-Z)"/>
+                    android:text="Nama (A-Z)" />
 
                 <RadioButton
                     android:id="@+id/radio_name_desc"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Nama (Z-A)"/>
+                    android:text="Nama (Z-A)" />
 
                 <RadioButton
                     android:id="@+id/radio_updated"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Terakhir Diperbarui"/>
+                    android:text="Terakhir Diperbarui" />
             </RadioGroup>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_apply_filter"
+                style="@style/Widget.Material3.Button"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Terapkan Filter"
-                style="@style/Widget.Material3.Button"/>
+                android:text="Terapkan Filter" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_reset_filter"
+                style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Reset Filter"
-                style="@style/Widget.Material3.Button.OutlinedButton"/>
+                android:text="Reset Filter" />
         </LinearLayout>
 
     </FrameLayout>

@@ -52,7 +52,7 @@ public final class LocationDao_Impl implements LocationDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "INSERT OR REPLACE INTO `locations` (`id`,`placeId`,`placeName`,`placeBusinessStatus`,`placeAddress`,`placeTypes`,`placeLatitude`,`placeLongitude`,`updatedBy`,`category`,`description`,`status`,`source`,`kecamatan`,`validFrom`,`validTo`,`isActive`) VALUES (nullif(?, 0),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
+        return "INSERT OR REPLACE INTO `locations` (`id`,`placeId`,`placeName`,`placeBusinessStatus`,`placeAddress`,`placeTypes`,`placeLatitude`,`placeLongitude`,`updatedBy`,`category`,`description`,`status`,`source`,`updatedAt`,`isActive`) VALUES (nullif(?, 0),?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
       }
 
       @Override
@@ -79,22 +79,16 @@ public final class LocationDao_Impl implements LocationDao {
         statement.bindString(11, entity.getDescription());
         statement.bindString(12, entity.getStatus());
         statement.bindString(13, entity.getSource());
-        statement.bindString(14, entity.getKecamatan());
-        statement.bindLong(15, entity.getValidFrom());
-        if (entity.getValidTo() == null) {
-          statement.bindNull(16);
-        } else {
-          statement.bindLong(16, entity.getValidTo());
-        }
+        statement.bindLong(14, entity.getUpdatedAt());
         final int _tmp = entity.isActive() ? 1 : 0;
-        statement.bindLong(17, _tmp);
+        statement.bindLong(15, _tmp);
       }
     };
     this.__insertionAdapterOfLocationEntity_1 = new EntityInsertionAdapter<LocationEntity>(__db) {
       @Override
       @NonNull
       protected String createQuery() {
-        return "INSERT OR ABORT INTO `locations` (`id`,`placeId`,`placeName`,`placeBusinessStatus`,`placeAddress`,`placeTypes`,`placeLatitude`,`placeLongitude`,`updatedBy`,`category`,`description`,`status`,`source`,`kecamatan`,`validFrom`,`validTo`,`isActive`) VALUES (nullif(?, 0),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
+        return "INSERT OR ABORT INTO `locations` (`id`,`placeId`,`placeName`,`placeBusinessStatus`,`placeAddress`,`placeTypes`,`placeLatitude`,`placeLongitude`,`updatedBy`,`category`,`description`,`status`,`source`,`updatedAt`,`isActive`) VALUES (nullif(?, 0),?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
       }
 
       @Override
@@ -121,22 +115,16 @@ public final class LocationDao_Impl implements LocationDao {
         statement.bindString(11, entity.getDescription());
         statement.bindString(12, entity.getStatus());
         statement.bindString(13, entity.getSource());
-        statement.bindString(14, entity.getKecamatan());
-        statement.bindLong(15, entity.getValidFrom());
-        if (entity.getValidTo() == null) {
-          statement.bindNull(16);
-        } else {
-          statement.bindLong(16, entity.getValidTo());
-        }
+        statement.bindLong(14, entity.getUpdatedAt());
         final int _tmp = entity.isActive() ? 1 : 0;
-        statement.bindLong(17, _tmp);
+        statement.bindLong(15, _tmp);
       }
     };
     this.__updateAdapterOfLocationEntity = new EntityDeletionOrUpdateAdapter<LocationEntity>(__db) {
       @Override
       @NonNull
       protected String createQuery() {
-        return "UPDATE OR ABORT `locations` SET `id` = ?,`placeId` = ?,`placeName` = ?,`placeBusinessStatus` = ?,`placeAddress` = ?,`placeTypes` = ?,`placeLatitude` = ?,`placeLongitude` = ?,`updatedBy` = ?,`category` = ?,`description` = ?,`status` = ?,`source` = ?,`kecamatan` = ?,`validFrom` = ?,`validTo` = ?,`isActive` = ? WHERE `id` = ?";
+        return "UPDATE OR ABORT `locations` SET `id` = ?,`placeId` = ?,`placeName` = ?,`placeBusinessStatus` = ?,`placeAddress` = ?,`placeTypes` = ?,`placeLatitude` = ?,`placeLongitude` = ?,`updatedBy` = ?,`category` = ?,`description` = ?,`status` = ?,`source` = ?,`updatedAt` = ?,`isActive` = ? WHERE `id` = ?";
       }
 
       @Override
@@ -163,16 +151,10 @@ public final class LocationDao_Impl implements LocationDao {
         statement.bindString(11, entity.getDescription());
         statement.bindString(12, entity.getStatus());
         statement.bindString(13, entity.getSource());
-        statement.bindString(14, entity.getKecamatan());
-        statement.bindLong(15, entity.getValidFrom());
-        if (entity.getValidTo() == null) {
-          statement.bindNull(16);
-        } else {
-          statement.bindLong(16, entity.getValidTo());
-        }
+        statement.bindLong(14, entity.getUpdatedAt());
         final int _tmp = entity.isActive() ? 1 : 0;
-        statement.bindLong(17, _tmp);
-        statement.bindLong(18, entity.getId());
+        statement.bindLong(15, _tmp);
+        statement.bindLong(16, entity.getId());
       }
     };
     this.__preparedStmtOfDeactivateLocation = new SharedSQLiteStatement(__db) {
@@ -182,7 +164,7 @@ public final class LocationDao_Impl implements LocationDao {
         final String _query = "\n"
                 + "      UPDATE locations\n"
                 + "      SET isActive = 0,\n"
-                + "          validTo = ?\n"
+                + "          updatedAt = ?\n"
                 + "      WHERE placeId = ?\n"
                 + "        AND isActive = 1\n"
                 + "    ";
@@ -300,9 +282,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final List<LocationEntity> _result = new ArrayList<LocationEntity>(_cursor.getCount());
           while (_cursor.moveToNext()) {
@@ -341,21 +321,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
             _result.add(_item);
           }
           return _result;
@@ -422,9 +394,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final LocationEntity _result;
           if (_cursor.moveToFirst()) {
@@ -462,21 +432,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _result = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _result = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
           } else {
             _result = null;
           }
@@ -516,9 +478,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final LocationEntity _result;
           if (_cursor.moveToFirst()) {
@@ -556,21 +516,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _result = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _result = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
           } else {
             _result = null;
           }
@@ -607,9 +559,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final List<LocationEntity> _result = new ArrayList<LocationEntity>(_cursor.getCount());
           while (_cursor.moveToNext()) {
@@ -648,21 +598,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
             _result.add(_item);
           }
           return _result;
@@ -677,7 +619,7 @@ public final class LocationDao_Impl implements LocationDao {
   @Override
   public Object getHistoryByPlaceId(final String placeId,
       final Continuation<? super List<LocationEntity>> $completion) {
-    final String _sql = "SELECT * FROM locations WHERE placeId = ? AND isActive = 0 ORDER BY validTo DESC";
+    final String _sql = "SELECT * FROM locations WHERE placeId = ? AND isActive = 0 ORDER BY updatedAt DESC";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
     int _argIndex = 1;
     _statement.bindString(_argIndex, placeId);
@@ -701,9 +643,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final List<LocationEntity> _result = new ArrayList<LocationEntity>(_cursor.getCount());
           while (_cursor.moveToNext()) {
@@ -742,21 +682,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
             _result.add(_item);
           }
           return _result;
@@ -810,9 +742,7 @@ public final class LocationDao_Impl implements LocationDao {
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfStatus = CursorUtil.getColumnIndexOrThrow(_cursor, "status");
           final int _cursorIndexOfSource = CursorUtil.getColumnIndexOrThrow(_cursor, "source");
-          final int _cursorIndexOfKecamatan = CursorUtil.getColumnIndexOrThrow(_cursor, "kecamatan");
-          final int _cursorIndexOfValidFrom = CursorUtil.getColumnIndexOrThrow(_cursor, "validFrom");
-          final int _cursorIndexOfValidTo = CursorUtil.getColumnIndexOrThrow(_cursor, "validTo");
+          final int _cursorIndexOfUpdatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "updatedAt");
           final int _cursorIndexOfIsActive = CursorUtil.getColumnIndexOrThrow(_cursor, "isActive");
           final List<LocationEntity> _result = new ArrayList<LocationEntity>(_cursor.getCount());
           while (_cursor.moveToNext()) {
@@ -851,21 +781,13 @@ public final class LocationDao_Impl implements LocationDao {
             _tmpStatus = _cursor.getString(_cursorIndexOfStatus);
             final String _tmpSource;
             _tmpSource = _cursor.getString(_cursorIndexOfSource);
-            final String _tmpKecamatan;
-            _tmpKecamatan = _cursor.getString(_cursorIndexOfKecamatan);
-            final long _tmpValidFrom;
-            _tmpValidFrom = _cursor.getLong(_cursorIndexOfValidFrom);
-            final Long _tmpValidTo;
-            if (_cursor.isNull(_cursorIndexOfValidTo)) {
-              _tmpValidTo = null;
-            } else {
-              _tmpValidTo = _cursor.getLong(_cursorIndexOfValidTo);
-            }
+            final long _tmpUpdatedAt;
+            _tmpUpdatedAt = _cursor.getLong(_cursorIndexOfUpdatedAt);
             final boolean _tmpIsActive;
             final int _tmp;
             _tmp = _cursor.getInt(_cursorIndexOfIsActive);
             _tmpIsActive = _tmp != 0;
-            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpKecamatan,_tmpValidFrom,_tmpValidTo,_tmpIsActive);
+            _item = new LocationEntity(_tmpId,_tmpPlaceId,_tmpPlaceName,_tmpPlaceBusinessStatus,_tmpPlaceAddress,_tmpPlaceTypes,_tmpPlaceLatitude,_tmpPlaceLongitude,_tmpUpdatedBy,_tmpCategory,_tmpDescription,_tmpStatus,_tmpSource,_tmpUpdatedAt,_tmpIsActive);
             _result.add(_item);
           }
           return _result;

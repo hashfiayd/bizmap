@@ -31,7 +31,7 @@ interface LocationDao {
         """
       UPDATE locations
       SET isActive = 0,
-          validTo = :timestamp
+          updatedAt = :timestamp
       WHERE placeId = :placeId
         AND isActive = 1
     """
@@ -44,7 +44,7 @@ interface LocationDao {
     @Query("SELECT * FROM locations WHERE isActive = 1")
     suspend fun getActiveLocations(): List<LocationEntity>
 
-    @Query("SELECT * FROM locations WHERE placeId = :placeId AND isActive = 0 ORDER BY validTo DESC")
+    @Query("SELECT * FROM locations WHERE placeId = :placeId AND isActive = 0 ORDER BY updatedAt DESC")
     suspend fun getHistoryByPlaceId(placeId: String): List<LocationEntity>
 
     @Query(

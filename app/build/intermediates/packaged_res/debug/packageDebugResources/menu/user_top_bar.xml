@@ -5,13 +5,13 @@
 
     <item
         android:id="@+id/edit_user"
-        android:title="Edit User"
         android:icon="@drawable/edit"
+        android:title="Edit User"
         app:showAsAction="ifRoom" />
 
     <item
         android:id="@+id/remove_user"
-        android:title="Remove User"
         android:icon="@drawable/delete"
+        android:title="Remove User"
         app:showAsAction="ifRoom" />
 </menu>
